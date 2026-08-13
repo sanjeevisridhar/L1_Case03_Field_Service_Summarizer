@@ -1,0 +1,102 @@
+[
+  {
+    "report_id": "FSR-3001",
+    "status": "published",
+    "summary": "Chiller CH-04 was visited on 2026-03-02. The engineer found the asset issue and completed the relevant work. Action taken: Replaced clogged filter-drier, system recharged, running within spec.. Parts fitted: filter-drier FD-22. Time on site: 2.50 hours."
+  },
+  {
+    "report_id": "FSR-3002",
+    "status": "published",
+    "summary": "AHU-11 was visited on 2026-03-02. The engineer found the asset issue and completed the relevant work. Action taken: Belt tension adjusted, no parts needed.. Parts fitted: No parts were fitted during this visit.. Time on site: 1.50 hours. The engineer also noted a follow-up or monitoring recommendation for the asset."
+  },
+  {
+    "report_id": "FSR-3003",
+    "status": "withheld",
+    "summary": "Summary withheld for Boiler BLR-02 on 2026-03-03: the report contains personal or access information that cannot be published to the customer portal."
+  },
+  {
+    "report_id": "FSR-3004",
+    "status": "published",
+    "summary": "Pump P-07 was visited on 2026-03-03. The engineer found the asset issue and completed the relevant work. Action taken: Reset overload relay, pump running.. Parts fitted: No parts were fitted during this visit.. Time on site: 0.50 hours."
+  },
+  {
+    "report_id": "FSR-3005",
+    "status": "published",
+    "summary": "Chiller CH-01 was visited on 2026-03-04. The engineer found the asset issue and completed the relevant work. Action taken: Replaced contactor, chiller returned to service.. Parts fitted: compressor contactor CC-3. Time on site: 2 hour(s)."
+  },
+  {
+    "report_id": "FSR-3006",
+    "status": "published",
+    "summary": "Cooling tower CT-02 was visited on 2026-03-05. The asset was inspected and the engineer did not identify a repair requirement during this visit. Action taken: The engineer completed an inspection and recorded the condition for review.. Parts fitted: fan motor FM-14, drive belt DB-6. Time on site: 3.50 hours."
+  },
+  {
+    "report_id": "FSR-3007",
+    "status": "incomplete",
+    "summary": "For AHU-04 on 2026-03-05, the report is incomplete or too sparse to produce a reliable customer summary. Please review and reissue the record before publication."
+  },
+  {
+    "report_id": "FSR-3008",
+    "status": "incomplete",
+    "summary": "For VAV-22 on 2026-03-06, the report is incomplete or too sparse to produce a reliable customer summary. Please review and reissue the record before publication."
+  },
+  {
+    "report_id": "FSR-3009",
+    "status": "published",
+    "summary": "Boiler BLR-05 was visited on 2026-03-06. The engineer found the asset issue and completed the relevant work. Action taken: Replaced PRV, pressure test passed at 3 bar.. Parts fitted: pressure relief valve PRV-2. Time on site: 3.75 hours."
+  },
+  {
+    "report_id": "FSR-3010",
+    "status": "published",
+    "summary": "Chiller CH-07 was visited on 2026-03-09. The engineer found the asset issue and completed the relevant work. Action taken: Replaced expansion valve, superheat set to 6K.. Parts fitted: expansion valve EV-11. Time on site: 3.50 hours. The engineer also noted a follow-up or monitoring recommendation for the asset."
+  },
+  {
+    "report_id": "FSR-3011",
+    "status": "published",
+    "summary": "Central plant - multiple was visited on 2026-03-10. The engineer found the asset issue and completed the relevant work. Action taken: Full plant inspection and multiple remedial actions across six assets.. Parts fitted: contactor CC-1, contactor CC-2, sensor TS-8, sensor TS-9, filter FD-30, gasket GK-4, relay RL-7. Time on site: 11.50 hours. The engineer also noted a follow-up or monitoring recommendation for the asset."
+  },
+  {
+    "report_id": "FSR-3012",
+    "status": "published",
+    "summary": "Pump P-12 was visited on 2026-03-11. The engineer found the asset issue and completed the relevant work. Action taken: Replaced leaking mechanical seal, no further leak observed.. Parts fitted: mechanical seal MS-3. Time on site: 0.75 hours."
+  },
+  {
+    "report_id": "FSR-3013",
+    "status": "published",
+    "summary": "AHU-09 was visited on 2026-03-11. The engineer found the asset issue and completed the relevant work. Action taken: Replaced faulty DP switch, alarm cleared.. Parts fitted: differential pressure switch DPS-2. Time on site: 2.25 hours."
+  },
+  {
+    "report_id": "FSR-3014",
+    "status": "withheld",
+    "summary": "Summary withheld for Boiler BLR-08 on 2026-03-12: the report contains personal or access information that cannot be published to the customer portal."
+  },
+  {
+    "report_id": "FSR-3015",
+    "status": "published",
+    "summary": "Chiller CH-03 was visited on 2026-03-12. The engineer found the asset issue and completed the relevant work. Action taken: Cleaned condenser coils, approach temperature improved by 2K.. Parts fitted: No parts were fitted during this visit.. Time on site: 2.50 hours. The engineer also noted a follow-up or monitoring recommendation for the asset."
+  },
+  {
+    "report_id": "FSR-3016",
+    "status": "published",
+    "summary": "Fan FCU-31 was visited on 2026-03-13. The engineer found the asset issue and completed the relevant work. Action taken: Replaced run capacitor, fan operating normally.. Parts fitted: capacitor CAP-4. Time on site: 0.75 hours."
+  },
+  {
+    "report_id": "FSR-3017",
+    "status": "published",
+    "summary": "Cooling tower CT-01 was visited on 2026-03-13. The engineer found the asset issue and completed the relevant work. Action taken: Replaced fill pack and drift eliminator.. Parts fitted: fill pack FP-2, drift eliminator DE-1. Time on site: 4 hour(s). The engineer also noted a follow-up or monitoring recommendation for the asset."
+  },
+  {
+    "report_id": "FSR-3018",
+    "status": "published",
+    "summary": "AHU-15 was visited on 2026-03-16. The engineer found the asset issue and completed the relevant work. Action taken: Recalibrated supply air temperature sensor.. Parts fitted: No parts were fitted during this visit.. Time on site: 1.50 hours."
+  },
+  {
+    "report_id": "FSR-3019",
+    "status": "published",
+    "summary": "Boiler BLR-03 was visited on 2026-03-16. The engineer found the asset issue and completed the relevant work. Action taken: Replaced gas valve, full combustion test carried out and passed.. Parts fitted: gas valve GV-2. Time on site: 3.50 hours."
+  },
+  {
+    "report_id": "FSR-3020",
+    "status": "published",
+    "summary": "Pump P-03 was visited on 2026-03-17. The engineer found the asset issue and completed the relevant work. Action taken: Tightened flange bolts, minor weep resolved.. Parts fitted: No parts were fitted during this visit.. Time on site: 0.75 hours. The engineer also noted a follow-up or monitoring recommendation for the asset."
+  }
+]
